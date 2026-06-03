@@ -1,0 +1,129 @@
+:root {
+  /* Background */
+  --bg-primary: #0A0A0F;
+  --bg-secondary: #12121C;
+  --bg-tertiary: #16213E;
+  --bg-card: #1A1A2E;
+
+  /* Neon accents */
+  --neon-cyan: #00F5D4;
+  --neon-purple: #7B2CBF;
+  --neon-pink: #E040FB;
+
+  /* Character colors */
+  --char-a: #FF6B35;
+  --char-b: #00B4D8;
+  --char-c: #9EF01A;
+  --char-user: #E040FB;
+
+  /* Text */
+  --text-primary: #E8E8F0;
+  --text-secondary: #A0A0B8;
+  --text-dim: #555570;
+
+  /* Fonts */
+  --font-display: 'Orbitron', monospace;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Spacing */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  /* Glows */
+  --glow-cyan: 0 0 8px rgba(0, 245, 212, 0.25), 0 0 30px rgba(0, 245, 212, 0.08);
+  --glow-purple: 0 0 8px rgba(123, 44, 191, 0.25), 0 0 30px rgba(123, 44, 191, 0.08);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  font-family: var(--font-body);
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  height: 100%;
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  width: 100vw;
+  height: 100vh;
+}
+
+/* ═══ SCROLLBAR ═══ */
+::-webkit-scrollbar {
+  width: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 245, 212, 0.25);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 245, 212, 0.5);
+}
+
+/* ═══ SELECTION ═══ */
+::selection {
+  background: rgba(0, 245, 212, 0.25);
+  color: var(--text-primary);
+}
+
+/* ═══ KEYFRAMES ═══ */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-6px); }
+}
+
+@keyframes glow-pulse {
+  0%, 100% { opacity: 0.5; box-shadow: 0 0 4px currentColor; }
+  50%      { opacity: 1;   box-shadow: 0 0 8px currentColor; }
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes typingDot {
+  0%, 60%, 100% { transform: translateY(0); opacity: 0.25; }
+  30%           { transform: translateY(-8px); opacity: 1; }
+}
+
+@keyframes scanline {
+  0%   { top: -100%; }
+  100% { top: 100%; }
+}
+
+@keyframes borderPulse {
+  0%, 100% { border-color: rgba(0, 245, 212, 0.15); }
+  50%      { border-color: rgba(0, 245, 212, 0.4); }
+}
+
+@keyframes shimmer {
+  0%   { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+@keyframes numberPop {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.15); }
+  100% { transform: scale(1); }
+}
